@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6238126278715536"
+     crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ニューヨーク 現在時刻｜日本との時差もすぐわかる</title>
+<meta name="description" content="ニューヨークの現在時刻と、日本（東京）との時差をリアルタイム表示。サマータイムにも自動対応。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ニューヨーク 現在時刻｜日本との時差もすぐわかる">
+<meta property="og:description" content="ニューヨークの現在時刻と、日本（東京）との時差をリアルタイム表示。サマータイムにも自動対応。">
+<meta property="og:url" content="https://skc-s.github.io/time/new-york.html">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:linear-gradient(180deg,#e8f4ff,#f7fbff 40%);color:#22364a}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+  .crumb{font-size:13px;color:#5b7a96;margin-bottom:14px}
+  .crumb a{color:#2f7fc4;text-decoration:none}
+  h1{font-size:28px;line-height:1.35;margin:0 0 8px}
+  .lead{color:#45657f;line-height:1.8;margin:0 0 20px}
+  .card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 8px 28px rgba(60,120,180,.12);margin-bottom:18px}
+  .conv{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end}
+  label{font-size:13px;font-weight:700;color:#5b7a96;display:block;margin-bottom:6px}
+  input{width:100%;font-size:26px;font-weight:700;padding:12px 14px;border:2px solid #cfe4f5;border-radius:14px;color:#22364a;background:#fbfdff}
+  input:focus{outline:none;border-color:#5aa9e6}
+  .swap{font-size:22px;color:#5aa9e6;padding-bottom:14px}
+  .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .quick button{border:1px solid #cfe4f5;background:#f2f8ff;color:#2f6da8;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+  h2{font-size:19px;margin:0 0 12px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{padding:10px 8px;border-bottom:1px solid #e6f0f8;text-align:left}
+  th{color:#5b7a96;font-size:13px}
+  td:last-child{font-weight:700}
+  .note{font-size:14px;color:#5b7a96;line-height:1.8}
+  .big{font-size:44px;font-weight:800;text-align:center;margin:6px 0}
+  .sub{text-align:center;color:#5b7a96;font-size:14px}
+  ol{line-height:2;padding-left:22px}
+  .house{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,#dff1ff,#eaf7ff);border-radius:20px;padding:18px;text-decoration:none;color:#22364a;margin-bottom:18px}
+  .house .face{font-size:40px;line-height:1}
+  .house b{display:block;font-size:16px;margin-bottom:3px}
+  .house span{font-size:13px;color:#45657f;line-height:1.6}
+  .links{display:flex;flex-wrap:wrap;gap:8px}
+  .links a{border:1px solid #cfe4f5;background:#f2f8ff;color:#2f6da8;border-radius:999px;padding:7px 14px;font-size:14px;text-decoration:none}
+  footer{margin-top:26px;font-size:13px;color:#7d97ad;text-align:center;line-height:1.9}
+  footer a{color:#2f7fc4;text-decoration:none}
+  @media (max-width:520px){h1{font-size:24px}input{font-size:22px}.conv{gap:8px}.big{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="https://skc-s.github.io/Free-App-Store/">Free App Store</a> ＞ <a href="https://skc-s.github.io/World-Clock/">世界時計</a> ＞ ニューヨーク 現在時刻</div>
+  <h1>ニューヨーク 現在時刻</h1>
+  <p class="lead">ニューヨークと東京の現在時刻を、リアルタイムで表示します。時差はサマータイム期間で変わるので、このページの表示がそのまま今の時差です。</p>
+  <div class="card">
+    <div class="sub">ニューヨーク（アメリカ東部時間）</div>
+    <div class="big" id="ny">--:--:--</div>
+    <div class="sub" id="nyDate"></div>
+  </div>
+  <div class="card">
+    <div class="sub">東京（日本時間）</div>
+    <div class="big" id="tk">--:--:--</div>
+    <div class="sub" id="tkDate"></div>
+    <p class="note" id="diff" style="text-align:center"></p>
+  </div>
+  <div class="card">
+    <h2>時差の目安</h2>
+    <table>
+      <tr><th>時期</th><th>時差</th><th>東京が昼12時のとき</th></tr>
+      <tr><td>サマータイム期間（3月第2日曜〜11月第1日曜）</td><td>13時間</td><td>前日の夜23時</td></tr>
+      <tr><td>それ以外</td><td>14時間</td><td>前日の夜22時</td></tr>
+    </table>
+    <p class="note">ニューヨークは東京より遅れているので、東京の昼間はニューヨークの前日の夜です。電話やオンライン会議の時間を決めるときは、日付がずれる点に注意してください。</p>
+  </div>
+  <a class="house" href="https://skc-s.github.io/Free-App-Store/">
+    <div class="face">🫧</div>
+    <div><b>ほかの便利アプリ・無料ゲームはこちら</b><span>QRコード作成、パスワード生成、世界時計など。インストール不要でそのまま使えます。</span></div>
+  </a>
+  <div class="card">
+    <h2>よく使われる変換・調べもの</h2>
+    <div class="links">
+      <a href="https://skc-s.github.io/convert/inch-cm.html">インチ cm 変換</a>
+      <a href="https://skc-s.github.io/convert/kg-lb.html">kg ポンド 変換</a>
+      <a href="https://skc-s.github.io/convert/fahrenheit-celsius.html">華氏 摂氏 変換</a>
+      <a href="https://skc-s.github.io/time/new-york.html">ニューヨーク 現在時刻</a>
+      <a href="https://skc-s.github.io/qr/wifi-qr.html">Wi-Fi QRコード 作り方</a>
+    </div>
+  </div>
+  <footer>
+    <a href="https://skc-s.github.io/">SKC-S トップ</a> ・ <a href="https://skc-s.github.io/Free-App-Store/">Free App Store</a>
+  </footer>
+</div>
+<script>
+  function show(){
+    const now=new Date();
+    const fmtT=tz=>new Intl.DateTimeFormat('ja-JP',{timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now);
+    const fmtD=tz=>new Intl.DateTimeFormat('ja-JP',{timeZone:tz,year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(now);
+    document.getElementById('ny').textContent=fmtT('America/New_York');
+    document.getElementById('nyDate').textContent=fmtD('America/New_York');
+    document.getElementById('tk').textContent=fmtT('Asia/Tokyo');
+    document.getElementById('tkDate').textContent=fmtD('Asia/Tokyo');
+    const off=tz=>{const s=new Intl.DateTimeFormat('en-US',{timeZone:tz,timeZoneName:'longOffset'}).format(now);const m=s.match(/GMT([+-]\d+)(?::(\d+))?/);return m?parseInt(m[1])*60+(m[2]?parseInt(m[2])*(m[1].startsWith('-')?-1:1):0):0;};
+    const d=(off('Asia/Tokyo')-off('America/New_York'))/60;
+    document.getElementById('diff').textContent='今の時差は '+d+' 時間（ニューヨークが遅れています）';
+  }
+  show(); setInterval(show,1000);
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6c8162f326f24eda98be4ffb43134be2"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
